@@ -1,1 +1,11 @@
-Welcome to the Working- wiki!
+# Working!!
+
+## 概要
+* タイトル：Working!!
+* ジャンル：シミュレーション
+* 動作環境：Windows10
+* 人　数　：1～4人
+---
+* 開発環境：Unity 2018.20f1
+* 開発期間：約3ヵ月
+* 開発人数：4人
