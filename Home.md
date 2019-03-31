@@ -10,3 +10,5 @@
 * 開発期間：約3ヵ月
 * 開発人数：4人
 ---
+[プロモーション動画](https://www.youtube.com/watch?v=xi_xdTxkuRI&t=25s)  
+[実行ファイルDL](https://www.dropbox.com/s/sh8j1ow9y44wx9j/Working%21%21_exe.zip?dl=0)
